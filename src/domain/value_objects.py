@@ -1,0 +1,15 @@
+import re
+from dataclasses import dataclass
+from src.domain.exceptions import ValidationError
+
+@dataclass(frozen=True) 
+class Email:
+    value: str
+
+    def __post_init__(self):
+        
+        if not re.match(r"[^@]+@[^@]+\.[^@]+", self.value):
+            raise ValidationError(f"Email inválido: {self.value}")
+
+    def __str__(self):
+        return self.value

@@ -1,0 +1,16 @@
+{
+    "orderId": "ORD003",
+    "orderDate": "2024-11-22",
+    "customer": {
+        "name": "Global Systems",
+        "email": "orders@global.com"
+    },
+    "items": [
+        {
+            "productCode": "PROD004",
+            "productName": "Monitor",
+            "quantity": 4,
+            "unitPrice": 300.00
+        }
+    ]
+}
