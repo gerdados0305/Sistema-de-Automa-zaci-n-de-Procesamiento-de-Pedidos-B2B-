@@ -5,6 +5,7 @@ from src.infrastructure.file_readers import CsvOrderReader, JsonOrderReader
 from src.application.processors import OrderProcessor
 from src.domain.exceptions import DomainError
 
+
 # Configuración de carpetas
 INPUT_DIR = 'input'
 OUTPUT_DIR = 'output'
